@@ -1,4 +1,7 @@
 # Biblioteca SOA
+Video explicando
+https://youtu.be/4CSftmrYvoY
+
 
 Back-end de uma biblioteca (livros, leitores e empréstimos) com arquitetura orientada a serviços.
 Python + Flask + SQLite, consumindo a API externa [Open Library](https://openlibrary.org/dev/docs/api/books).
